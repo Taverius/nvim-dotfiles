@@ -93,7 +93,7 @@ require("lazy").setup({
         cond = fn.executable("cmake")
             or (not fn.has("windows")) and fn.executable("make")
             or false,
-        build = fn.executable("cmake") and "cmake -S. -Bbuild -DCMAKE_BUILD_TYPE=Release && cmake --build build --config Release"
+        build = fn.executable("cmake") and "cmake -S. -Bbuild -DCMAKE_BUILD_TYPE=Release && cmake --build build --config Release --target install"
             or (not fn.has("windows")) and fn.executable("make") and "make"
             or nil,
     },
