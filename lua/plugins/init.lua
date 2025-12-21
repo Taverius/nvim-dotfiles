@@ -196,23 +196,9 @@ require("lazy").setup({
 
     -- Motions
     {
-        "ggandor/lightspeed.nvim",
+        url = "https://codeberg.org/andyg/leap.nvim",
         dependencies = {
             "tpope/vim-repeat",
-        },
-        cond = false,
-    },
-    {
-        "ggandor/leap.nvim",
-        dependencies = {
-            "tpope/vim-repeat",
-        },
-    },
-    {
-        "ggandor/flit.nvim",
-        dependencies = {
-            "tpope/vim-repeat",
-            "ggandor/leap.nvim",
         },
     },
     "haya14busa/vim-asterisk",
