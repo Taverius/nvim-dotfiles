@@ -1,5 +1,5 @@
 --   vi: tw=100
--- lua/plugins/init.lua @ Leonardo Valeri Manera 2023
+-- lua/plugins/init.lua @ Leonardo Valeri Manera 2025
 
 local opt = vim.opt
 local fn = vim.fn
