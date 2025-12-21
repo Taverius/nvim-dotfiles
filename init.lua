@@ -1,5 +1,5 @@
 --   vi: tw=100
--- init.lua @ Leonardo Valeri Manera 2023
+-- init.lua @ Leonardo Valeri Manera 2025
 
 local source = function(file)
     vim.cmd.source(vim.fn.stdpath('config') .. "/vim/" .. string.gsub(file, "%.", "/") .. ".vim")
@@ -31,7 +31,6 @@ require("plugins.nvim-cmp")
 require("plugins.lualine")
 require("plugins.tabline")
 require("plugins.leap")
-require("plugins.flit")
 require("plugins.is")
 require("plugins.mini-nvim")
 require("plugins.vim-numbertoggle")
