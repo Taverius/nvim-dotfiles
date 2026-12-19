@@ -1,5 +1,5 @@
 "   vi: tw=100
-" ginit.vim @ (c) Leonardo Valeri Manera 2022
+" ginit.vim @ (c) Leonardo Valeri Manera 2026
 
 set guioptions-=Te      " Remove the toolbar and gui tab-bar
 " set guioptions+=d       " Dark mode
@@ -29,7 +29,7 @@ nnoremap <silent> <C-ScrollWheelDown> :set guifont=-<CR>
 
 if exists("g:neovide")
     " We're in Neovide
-    set guifont=VictorMono_Nerd_Font:h13:#e-subpixelantialias
+    set guifont=VictorMono_Nerd_Font:h13
 
     " Zoom in/out with scale with [Ctrl -] and [Ctrl =]
     let g:neovide_scale_factor=1.0
