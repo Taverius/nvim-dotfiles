@@ -47,37 +47,6 @@ if exists("g:neovide")
 
     " Low refresh rate when idle
     let g:neovide_refresh_rate_idle = 5
-elseif exists('g:fvim_loaded')
-    " We're in FVim
-    set guifont=VictorMono\ Nerd\ Font:h16
-
-    nnoremap <A-CR> :FVimToggleFullScreen<CR>
-
-    " Fancy cursor
-    FVimCursorSmoothMove v:true
-    FVimCursorSmoothBlink v:true
-
-    " Title bar tweaks
-    FVimCustomTitleBar v:true
-
-    " Font stuff
-    FVimFontAntialias v:true
-    FVimFontAutohint v:true
-    FVimFontHintLevel 'full'
-    FVimFontLigature v:true
-    FVimFontSubpixel v:true
-
-    " Disable built-in NerfFont glyphs
-    FVimFontNoBuiltinSymbols v:true
-
-    " Automatic input method engagement in Insert mode
-    FVimKeyAutoIme v:true
-
-    " Default options (workspace-agnostic)
-    FVimDefaultWindowWidth 1300
-    FVimDefaultWindowHeight 1400
-elseif exists('g:goneovim')
-    " We're in Goneovim
 else
     " Assume nvim-qt
 
