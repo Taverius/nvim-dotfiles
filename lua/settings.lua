@@ -1,5 +1,5 @@
 --   vi: tw=100
--- lua/settings.lua @ Leonardo Valeri Manera 2022
+-- lua/settings.lua @ Leonardo Valeri Manera 2026
 
 local stdconfig = vim.fn.stdpath("config") .. "/vim/settings"
 local opt = vim.opt
@@ -86,9 +86,9 @@ opt.tags:prepend(fn.fnamemodify(fn.stdpath('state'), [[:p:gs?\?/?]]) .. 'tags')
                                             -- Set a default tags file in 'state'
 opt.viewoptions:remove { "curdir" }         -- Don't save $CWD in the view file
 opt.titlestring = [[%f\]] .. [[%h%m%r%w]]   -- File name & flags
-opt.titlestring = opt.titlestring:get() .. [[\ -\ %{substitute(expand(v:progname),\ '\.exe',\ '',\ '')}]]
+opt.titlestring = opt.titlestring:get() .. [[\ -\ %{substitute(expand(v:progname), '\.exe', '', '')}]]
                                             -- Program name
-opt.titlestring = opt.titlestring:get() .. [[\ -\ %{substitute(getcwd(),\ $HOME,\ '~',\ '')}]]
+opt.titlestring = opt.titlestring:get() .. [[\ -\ %{substitute(getcwd(), $HOME, '~', '')}]]
                                             -- Working directory
 
 -- Force OSC 52 clipboard provider for TUI SSH sessions
