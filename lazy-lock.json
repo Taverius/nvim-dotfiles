@@ -1,5 +1,6 @@
 {
   "LazyVim": { "branch": "main", "commit": "3160cd5e6ad979e7da9130e5b96e32e25ace771b" },
+  "SchemaStore.nvim": { "branch": "main", "commit": "87ec4dd1e6e2a1094dd8db01397772f880d416e4" },
   "aerial.nvim": { "branch": "master", "commit": "2f9fb98946b915c327e6d918508af53d59d9952a" },
   "astrotheme": { "branch": "main", "commit": "f57fdd3eaeaac5572e60325f2b78ee75676a11fd" },
   "bg.nvim": { "branch": "main", "commit": "85da2c68409820466753b50c2e6f699517778a17" },
@@ -35,9 +36,9 @@
   "mini.bracketed": { "branch": "main", "commit": "0c8803dc9e0714bbe96c2af60463511bd030eca7" },
   "mini.comment": { "branch": "main", "commit": "849c243e0fc5265c95e751cf8ece23f20daa4dd5" },
   "mini.diff": { "branch": "main", "commit": "92385df93f81a0934e50c03615865041bc074b28" },
-  "mini.files": { "branch": "main", "commit": "bf671396edd8b462c98044376582bb3a2ce79a80" },
+  "mini.files": { "branch": "main", "commit": "052452ba73af2d4b20d43788ea7c30c99f74f9ad" },
   "mini.hipatterns": { "branch": "main", "commit": "012ae1f3070ad47973d09c730091be2ee4bef09c" },
-  "mini.icons": { "branch": "main", "commit": "5d58117d176c133f4cb5585ec8cb3450881c89a0" },
+  "mini.icons": { "branch": "main", "commit": "a1cd71362cf7dbb60dd9cdcfbd3cda9665b2b4a4" },
   "mini.move": { "branch": "main", "commit": "640f7e3524e4d749d4dcaf1b462d974c3d38bd73" },
   "mini.pairs": { "branch": "main", "commit": "e332261859814c307e72458222070f84b6d6f4e8" },
   "mini.splitjoin": { "branch": "main", "commit": "f40a3f239ced93213d7dd5ef9a4aee6f5df7f83d" },
