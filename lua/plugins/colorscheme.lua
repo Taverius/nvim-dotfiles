@@ -1,8 +1,6 @@
 -- Define and configure colorschemes
 return {
   -- Disable LazyVim's provided colorschemes
-  { "folke/tokyonight.nvim", enabled = false },
-  { "catppuccin/nvim", name = "catppuccin", enabled = false },
   {
     "AstroNvim/astrotheme",
     lazy = true,
