@@ -2,8 +2,6 @@
 return {
   {
     "tpope/vim-characterize",
-    keys = {
-      { "n", "<leader>=u", "<Plug>(characterize)", { remap = true, desc = "Characterize" } },
-    },
+    lazy = false,
   },
 }
