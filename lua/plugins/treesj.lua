@@ -3,6 +3,9 @@ return {
   opts = {
     use_default_mappings = false,
   },
+  config = function(opts)
+    require("treesj").setup(opts)
+  end,
   keys = {
     {
       "gS",
