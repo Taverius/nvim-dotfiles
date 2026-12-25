@@ -60,9 +60,13 @@ map("n", "<Leader>=s", function()
   print(vim.api.nvim_eval([[join(map(synstack(line('.'), col('.')), 'synIDattr(v:val, "name")'), '/')]]))
 end, { desc = "Show syntax group under cursor" })
 
+-- vim-characterize
+map("n", "<leader>=u", "<Plug>(characterize)", { remap = true, desc = "Characterize" })
+
 -- which-key additions
 local wk = require("which-key")
 wk.add({
+  { "<leader>K", icon = { icon = "󰞋", color = "yellow", hl = "Normal" } },
   { "<leader>=", group = "utilities", icon = { icon = "⚡", color = "green", hl = "Normal" } },
   { "<leader>h", group = "haunt", icon = { icon = "󱙝", color = "purple", hl = "Normal" } },
 })
