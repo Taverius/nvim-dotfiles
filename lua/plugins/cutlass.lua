@@ -2,6 +2,7 @@
 return {
   {
     "gbprod/cutlass.nvim",
+    lazy = false,
     opts = {
       cut_key = "m", -- m is our yank-and-delete key
       override_del = true, -- Also override <DEL>
