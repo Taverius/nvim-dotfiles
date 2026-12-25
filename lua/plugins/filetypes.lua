@@ -1,11 +1,21 @@
 -- basic filetypes
 return {
   -- NSIS installer files
-  "k-takata/vim-nsis",
+  {
+    "k-takata/vim-nsis",
+    lazy = false,
+  },
 
   -- OpenWRT UCI
-  "cmcaine/vim-uci",
+  {
+    "cmcaine/vim-uci",
+    lazy = false,
+  },
 
   -- Starsector
-  { "Taverius/starsector-ft.vim", dev = false },
+  {
+    "Taverius/starsector-ft.vim",
+    dev = false,
+    lazy = false,
+  },
 }
